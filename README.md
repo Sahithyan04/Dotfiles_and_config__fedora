@@ -15,12 +15,6 @@ dnf/         → DNF-related references
 scripts/     → Bootstrap automation  
 ```
 
-## Purpose
-
-- Keep configuration files version-controlled
-- Enable fast, repeatable Fedora setup
-- Avoid manual reconfiguration after reinstall
-- Separate user-level configs from system files
 
 ## Usage
 
