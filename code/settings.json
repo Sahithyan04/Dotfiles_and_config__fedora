@@ -1,0 +1,71 @@
+{
+  // ===== THEME & LOOK =====
+  "workbench.colorTheme": "Tokyo Night",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.productIconTheme": "fluent-icons",
+  "workbench.startupEditor": "none",
+  "window.titleBarStyle": "custom",
+  "window.zoomLevel": 0,
+  "editor.fontFamily": "'Fira Code', 'JetBrains Mono', 'Cascadia Code', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 15,
+  "editor.lineHeight": 1.5,
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorStyle": "line",
+  "editor.renderWhitespace": "selection",
+  "editor.smoothScrolling": true,
+  "editor.minimap.enabled": false,
+  "editor.scrollBeyondLastLine": false,
+  "workbench.statusBar.visible": true,
+  "workbench.layoutControl.enabled": false,
+  "window.commandCenter": false,
+  // ===== EDITOR BEHAVIOR =====
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": false,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true
+  },
+  // ===== INTELLISENSE & AUTOCOMPLETE =====
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  "editor.suggestSelection": "first",
+  "editor.inlineSuggest.enabled": true,
+  // ===== TERMINAL =====
+  "terminal.integrated.fontFamily": "JetBrains Mono",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.smoothScrolling": true,
+  "terminal.integrated.defaultProfile.linux": "bash",
+  // ===== GIT & VERSION CONTROL =====
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "git.autofetch": true,
+  // ===== BREADCRUMBS & EXPLORER =====
+  "breadcrumbs.enabled": true,
+  "explorer.compactFolders": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  // ===== EXTENSIONS (RECOMMENDED) =====
+  "extensions.ignoreRecommendations": false,
+  "extensions.autoUpdate": true,
+  // ===== CODE WRAPPING =====
+  "editor.wordWrap": "on",
+  "editor.wordWrapColumn": 120,
+  // ===== MISC =====
+  "telemetry.telemetryLevel": "off",
+  "security.workspace.trust.enabled": false,
+  "workbench.editor.enablePreview": false
+}

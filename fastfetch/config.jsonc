@@ -1,0 +1,27 @@
+{
+  "logo": {
+    "source": "fedora_small"
+  },
+  "modules": [
+    {
+      "type": "os",
+      "key": "OS"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel"
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime"
+    },
+    {
+      "type": "memory",
+      "key": "Memory"
+    },
+    {
+      "type": "battery",
+      "key": "Battery"
+    }
+  ]
+}
