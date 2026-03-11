@@ -1,7 +1,7 @@
 
 # Fedora Configuration & Dotfiles
 
-This repository contains my personal Fedora Linux configuration and a bootstrap script to quickly reproduce my development environment on a fresh system.
+This repository contains my personal Fedora Linux configuration and a bootstrap script to quickly reproduce development environment on a fresh system.
 
 ## Structure
 
@@ -25,14 +25,10 @@ chmod +x scripts/bootstrap.sh
 ./scripts/bootstrap.sh
 ```
 
-Log out and log back in after execution (required for Docker group changes).
+Log out and log back in after execution.
 
-## Notes
 
-- User-level configuration only
-- No secrets or credentials tracked
-- Safe to re-run the bootstrap script
 
 ## Supported Platform
 
-- Fedora (KDE spin)
+- Fedora - KDE spin
